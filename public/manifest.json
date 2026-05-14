@@ -25,7 +25,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "@anythingllm-extension.Mintplex-Labs",
+      "id": "@anythingllm-extension.community",
       "strict_min_version": "109.0"
     }
   },
